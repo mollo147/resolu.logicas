@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1> Pedido de Products (4 Iems Fijos)</h1>
+    <p>Ingesa la cantidad deseada para cada productos. El precio base esta fijo en la logica.</p>
+    <form id="formulario-pedido">
+<table>
+    <thead>
+
+        <tr>
+            <th>Productos</th>
+            <th>Precio Unitario Fijo</th>
+            <th>Cantidad a Pedir</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Cafe Premium (ID: C01)</td>
+            <td>$ 8.50</td>
+            <td><input type="number" id="cantidad-C01" value="0" min="0"></td>
+        </tr>
+        <tr>
+            <td>Te verde ()ID: T02</td>
+            <td>$ 5.00</td>
+            <td><input type="number" id="cantidad-T02" value="0" min="0"></td>
+        </tr>
+        <tr>
+            <td>Cacao en Polvo(ID: P03)</td>
+            <td>$ 12.75</td>
+            <td><input type="number" id="cantidad-P03" value="0" min="0"></td>
+        </tr>
+        <tr>
+            <td>Miel Pura (ID: M04)</td>
+            <td>$ 9.20</td>
+            <td><input type="number" id="cantidad-M04" value="0" min="0"></td>
+        </tr>
+    </tbody>
+</table>
+<br>
+<button type="button" onclick="procesarPedido()">
+    calcular total y procesar
+</button>
+    </form>
+    <hr>
+    <h2>Resumen del Pedido:</h2>
+    <p id="resumen-final"> Inicia el calculo del pedido...</p>
+
+    <script src="s"></script>
+</body>
+</html>
